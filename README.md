@@ -1,5 +1,8 @@
 # Digital Communication Simulations - MATLAB Code Library
 
+
+![Digital-Communication-Matlab-Code-Files Architecture](docs/architecture.svg)
+
 ## Overview
 This repository contains a collection of MATLAB scripts designed for the simulation and visualization of various analog and digital modulation techniques used in telecommunications. These scripts serve as educational tools for understanding signal processing, waveform generation, and the fundamental principles of digital communication.
 
