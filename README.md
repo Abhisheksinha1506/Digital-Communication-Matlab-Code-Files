@@ -1,29 +1,5 @@
 # Digital Communication Simulations - MATLAB Code Library
 
-![Digital-Communication-Matlab-Code-Files Architecture](docs/architecture.svg)
-
-<details>
-<summary>Technical Architecture &amp; Audit Flowchart (Mermaid)</summary>
-
-```mermaid
-flowchart TB
-    subgraph Entry["1. Entry & Interface (MATLAB)"]
-        UI["Root Entry"]
-    end
-    subgraph Core["2. Audited Code Modules"]
-        Logic["docs"]
-    end
-    subgraph Data["3. State, Assets & Integrations"]
-        Store["Local Runtime"]
-        Audit["[AUDIT] No automated test suite detected"]
-    end
-    UI -->|"Invokes / Events"| Logic
-    Logic -->|"Reads / Writes"| Store
-    Logic -.->|"Audit Finding"| Audit
-```
-
-</details>
-
 ## Overview
 This repository contains a collection of MATLAB scripts designed for the simulation and visualization of various analog and digital modulation techniques used in telecommunications. These scripts serve as educational tools for understanding signal processing, waveform generation, and the fundamental principles of digital communication.
 
